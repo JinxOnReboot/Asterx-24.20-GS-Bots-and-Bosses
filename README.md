@@ -1,7 +1,5 @@
 # Asterx 24.20
 
-[Français](README.md)
-
 Fortnite **24.20** gameserver (CL-25156858, UE 5.1) with 95 bots that loot, build, edit and fight, the season's boss, and a choice between arena and tournament at startup. This repository contains the server DLL and the client DLL.
 
 ## Features
