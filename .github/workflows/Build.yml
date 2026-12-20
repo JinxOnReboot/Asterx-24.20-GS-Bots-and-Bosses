@@ -1,0 +1,40 @@
+name: Build Asterx 24.20
+
+on: [ "push", "pull_request" ]
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: windows-2022
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Setup MSBuild
+        uses: microsoft/setup-msbuild@v2
+
+      - name: Compile Asterx
+        working-directory: ${{env.GITHUB_WORKSPACE}}
+        run: msbuild Asterx.sln /t:Build /p:Configuration=Release /p:Platform=x64 /m:1
+
+      - name: Upload Compiled Asterx DLL
+        uses: actions/upload-artifact@v4
+        with:
+          name: Asterx-24.20
+          path: |
+            ./x64/Release/Asterx.dll
+            ./x64/Release/Asterx.pdb
+          if-no-files-found: error
+          retention-days: 90
+
+      - name: Upload Compiled AsterxClient DLL
+        uses: actions/upload-artifact@v4
+        with:
+          name: AsterxClient-24.20
+          path: |
+            ./x64/Release/AsterxClient-24.20.dll
+            ./x64/Release/AsterxClient-24.20.pdb
+          if-no-files-found: error
+          retention-days: 90
