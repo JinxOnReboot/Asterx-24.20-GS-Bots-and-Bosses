@@ -2,47 +2,48 @@
 
 ## 1.0.0 (20/12/2026)
 
-Première version publique. Modifications apportées à la source Silicon 26.30, portée en Fortnite 24.20.
+First public release. Changes made to the Silicon 26.30 source code, ported to Fortnite 24.20.
 
-### Ajouté
+### Added
 
 **Bots**
 
-- 95 bots avec skins et noms, compilés dans la DLL
-- Trois niveaux et six styles de jeu
-- Saut du bus, loot, changement d'arme, soins, sprint tactique avec endurance
-- Constructions, edits, box fights, montées en 90, reprises de hauteur, prises de murs
-- Vue et ouïe limitées, erreurs humaines, adaptation au niveau du joueur
-- Grappins ODM, ponts au-dessus de l'eau, emotes, activités sur l'île de départ
+- 95 bots with skins and names, compiled into the DLL
+- Three difficulty levels and six play styles
+- Jumping off the bus, looting, weapon switching, healing, tactical sprinting with stamina
+- Building, editing, box fights, 90-degree climbs, regaining height, wall grabs
+- Limited sight and hearing, human errors, adaptation to the player’s skill level
+- ODM grappling hooks, bridges over water, emotes, activities on the starting island
+*** Translated with www.DeepL.com/Translator (free version) ***
 
 **Boss**
 
-- Highcard et ses deux gardes, avec leurs tenues, leur butin et l'ouverture du coffre-fort
-- Apparition hors de l'eau, loin des joueurs quand c'est possible
+- Highcard and his two guards, along with their outfits, loot, and the safe
+- Appears out of the water, far from the players whenever possible
 
-**Arène et tournoi**
+**Arena and Tournament**
 
-- Choix du mode dans la console au démarrage
-- Compteur de points du jeu, totaux séparés et gardés d'une partie à l'autre
+- Select the mode from the console at startup
+- In-game score counter; separate totals are saved from one game to the next
 
-**Partie**
+**Game**
 
-- Établis, distributeurs et panneaux de primes avec l'interface du jeu
-- Mode spectateur, ralenti de victoire, écran de fin
-- F5 pour rejoindre le serveur depuis le menu principal
-- Or réglable dans les coffres et les caisses, matériaux lâchés par les bots
-- Lames cinétiques, pompes grondeurs et grappins ODM dans le butin
+- Workbenches, dispensers, and reward panels integrated with the game interface
+- Spectator mode, victory replay, and end screen
+- Press F5 to join the server from the main menu
+- Adjustable gold amounts in chests and crates, and materials dropped by bots
+- Kinetic blades, Thunder Pumps, and ODM grappling hooks in the loot
 
-### Corrigé
+### Fixed
 
-- Lame cinétique : recharge des ruées et compteur à 0 quand on la ressortait
-- Île en l'air : bâtiments détruits à son arrivée
-- Carte : zones et noms cachés (« ??? »)
-- Lances Foudroyantes : roquette absente
-- Boîtes de munitions : pas de flèches ni de munitions de sniper
-- Fil des éliminations vide, et éliminations de l'équipe non comptées
-- Points faibles absents sur l'île de départ
-- Récolte et coût des constructions
-- Noms « Anonyme » à la place de ceux des bots
-- Plantage du serveur à l'explosion d'une station-service
-- Serveur figé après un clic dans sa console
+- Kinetic Blade: Rushes would recharge and the counter would reset to 0 when the weapon was re-equipped
+- Floating Island: Buildings were destroyed upon arrival
+- Map: Hidden areas and names (“???”)
+- Lightning Spears: Rocket missing
+- Ammo Crates: No arrows or sniper ammo
+- Kill log was empty, and team kills were not counted
+- Weak points were missing on the starting island
+- Resource harvesting and building costs
+- Names displayed as “Anonymous” instead of the bots’ names
+- Server crash when a gas station exploded
+- Server froze after clicking in the console
